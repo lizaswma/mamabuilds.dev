@@ -49,3 +49,6 @@ Tiny Tongues is live on the App Store after a few rounds of review - I wrote up 
 [Tiny Tongues is on the App Store, on the fourth try](/blog/tiny-tongues-on-the-app-store).
 Android is still in closed testing while I recruit enough testers to publish on Google Play.
 I'm still adding decks, and feedback of any kind is very welcome.
+
+If your child is ready to start reading Chinese characters, take a look at
+[Tiny Strokes](/projects/tiny-strokes), which is coming soon.
