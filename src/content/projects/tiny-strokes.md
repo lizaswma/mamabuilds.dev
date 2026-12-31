@@ -18,17 +18,14 @@ So I figured I'd make an app. The best part of building it myself, instead of us
 pre-made, is that I get to pick the words I think are most useful for her. It's also been fun for
 me, because I'm learning the characters as I go.
 
-I do wonder if I'm being a bit of a tiger mom. Does a toddler really need to learn how to read? I
-don't have a good answer, so I kept it gentle: short sessions, no penalty for a wrong tap, and a
-sticker at the end.
+Am I being a bit of a tiger mom? Does a toddler really need to learn how to read? I probably am, and
+she probably doesn't. But sharing something I made with her feels so good, and we get to figure out
+what actually makes sense for her together.
 
 The first time she tried it, she got some of the basic characters right, like 口 (mouth)! I
 couldn't tell if it was a fluke, or if the characters really do look like the things they mean.
 Numbers were harder. She can recite them, but counting isn't quite her strong suit yet - though
 she has started negotiating for two minutes instead of one.
-
-If your child is still learning to say the words, start with [Tiny Tongues](/projects/tiny-tongues).
-Tiny Strokes is for reading them.
 
 ## What it does
 
@@ -55,11 +52,18 @@ them, and it works best for kids who already hear or speak some Mandarin.
 
 ## How I built it
 
-I leaned on AI a lot, not just to build the app but to understand how to approach teaching her to
-read. A Chinese-speaking friend of the family gave me helpful advice too.
+I leaned on AI a lot, and not just for the building. It also helped me work out how to approach
+teaching her to read. That's something I'm learning about building with AI as a parent: I can craft
+a curriculum that's unique to my child. It's also really hard to do well, and I want to get better
+at it over time.
+
+The most helpful advice was about where to start. Some Chinese characters are pictorial - 山
+(mountain) looks a bit like a mountain - and learning those first gives you a base to build on. I'd
+seen other apps do this too. A Chinese-speaking family friend suggested adding numbers, so those
+are in there as well.
 
 I wanted it to look and feel like [Tiny Tongues](/projects/tiny-tongues), so it has the same soft
-watercolor pictures and the same Mandarin voice. The two apps are meant to feel like a pair.
+watercolor pictures and the same Mandarin voice.
 
 A couple of things I changed along the way:
 
@@ -74,3 +78,6 @@ A couple of things I changed along the way:
 
 Tiny Strokes is coming soon to the App Store for iPhone and iPad. Questions? See the
 [support page](/tiny-strokes/support) or the [privacy policy](/tiny-strokes/privacy).
+
+If your child is still learning to say the words, start with [Tiny Tongues](/projects/tiny-tongues).
+Tiny Strokes is for reading them.
