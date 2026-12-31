@@ -25,7 +25,8 @@ what actually makes sense for her together.
 The first time she tried it, she got some of the basic characters right, like 口 (mouth)! I
 couldn't tell if it was a fluke, or if the characters really do look like the things they mean.
 Numbers were harder. She can recite them, but counting isn't quite her strong suit yet - though
-she has started negotiating for two minutes instead of one.
+she has started negotiating for two minutes instead of one. (The one-minute thing goes back to
+[Little Rabbit Timer](/projects/little-rabbit-timer).)
 
 ## What it does
 
@@ -57,10 +58,10 @@ teaching her to read. That's something I'm learning about building with AI as a 
 a curriculum that's unique to my child. It's also really hard to do well, and I want to get better
 at it over time.
 
-The most helpful advice was about where to start. Some Chinese characters are pictorial - 山
-(mountain) looks a bit like a mountain - and learning those first gives you a base to build on. I'd
-seen other apps do this too. A Chinese-speaking family friend suggested adding numbers, so those
-are in there as well.
+The most helpful advice came from a Chinese-speaking family friend. Some Chinese characters are
+pictorial - 山 (mountain) looks a bit like a mountain - and learning those first gives you a base
+to build on. I'd seen other apps do this too. The same friend suggested starting on numbers, so
+those are in there as well.
 
 I wanted it to look and feel like [Tiny Tongues](/projects/tiny-tongues), so it has the same soft
 watercolor pictures and the same Mandarin voice.
