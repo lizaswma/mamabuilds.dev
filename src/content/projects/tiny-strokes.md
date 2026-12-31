@@ -1,7 +1,7 @@
 ---
 title: "Tiny Strokes"
 category: "For Kids"
-summary: "A gentle matching game that helps toddlers learn to read their first Chinese characters. See a character, find its picture, hear it in Mandarin. Free."
+summary: "A gentle matching game that helps toddlers learn to read their first Chinese characters. See a character, find its picture, hear it in Mandarin."
 status: "Coming soon to iOS"
 iconImage: "/images/tiny-strokes/icon.png"
 favicon: "/images/tiny-strokes/favicon.png"
@@ -10,9 +10,10 @@ added: 2026-12-30
 
 ## Why I built this
 
-Kids my daughter's age are starting to learn how to read. She speaks Mandarin, but I can only
-read a bit of Chinese myself (thank you, Hong Kong dramas and Duolingo), so I didn't know how to
-teach her.
+Kids my daughter's age are starting to learn how to read in English. I'm not teaching her English
+right now, but I didn't want her to miss out on the reading experience because of that. She speaks
+Mandarin, so Chinese made sense. The catch is that I can only read a bit of it myself (thank you,
+Hong Kong dramas and Duolingo), so I didn't know how to teach her.
 
 So I figured I'd make an app. The best part of building it myself, instead of using something
 pre-made, is that I get to pick the words I think are most useful for her. It's also been fun for
