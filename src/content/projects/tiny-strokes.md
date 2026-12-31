@@ -1,7 +1,7 @@
 ---
 title: "Tiny Strokes"
 category: "For Kids"
-summary: "A gentle matching game that helps toddlers learn to read their first Chinese characters. See a character, find its picture, hear it in Mandarin. Free, with no ads, no accounts, and no tracking."
+summary: "A gentle matching game that helps toddlers learn to read their first Chinese characters. See a character, find its picture, hear it in Mandarin. Free."
 status: "Coming soon to iOS"
 iconImage: "/images/tiny-strokes/icon.png"
 favicon: "/images/tiny-strokes/favicon.png"
@@ -39,7 +39,7 @@ she has started negotiating for two minutes instead of one. (The one-minute thin
 - Sessions are short - 3, 5, or 8 rounds - and each one ends with a sticker for the sticker book.
 - Settings show parents which characters are new, learning, or mastered, with English meanings, so
   you can follow along even if you don't read Chinese.
-- Works offline, with no accounts, no ads, and no data collection.
+- Works offline.
 
 Tiny Strokes uses simplified characters. It teaches children to recognize characters, not write
 them, and it works best for kids who already hear or speak some Mandarin.
